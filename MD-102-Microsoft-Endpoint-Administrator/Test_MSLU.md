@@ -4,6 +4,8 @@ All 60 questions and choices, with the answer key updated from the supplied grad
 
 
 
+---
+
 ### Question 1 of 60
 
 BitLocker recovery key after BIOS update: where should helpdesk look first?
@@ -28,6 +30,8 @@ Details:
  Intune device record in Microsoft Intune admin center.
 
 
+
+---
 
 ### Question 2 of 60
 
@@ -54,6 +58,8 @@ Details:
 
 
 
+---
+
 ### Question 3 of 60
 
 Which is NOT a Zero Trust principle?
@@ -78,6 +84,8 @@ Details:
  Trust the internal network.
 
 
+
+---
 
 ### Question 4 of 60
 
@@ -104,6 +112,8 @@ Details:
 
 
 
+---
+
 ### Question 5 of 60
 
 Outlook iOS APP assigned to device group not enforced: why?
@@ -128,6 +138,8 @@ Details:
  APP must target user groups.
 
 
+
+---
 
 ### Question 6 of 60
 
@@ -154,6 +166,8 @@ Details:
 
 
 
+---
+
 ### Question 7 of 60
 
 Relationship between MDM and MAM?
@@ -179,6 +193,8 @@ Details:
 
 
 
+---
+
 ### Question 8 of 60
 
 Intune compliance dashboard, nightly reporting, 90-day history and audit alerts: which combination?
@@ -203,6 +219,8 @@ Details:
  Data Warehouse/OData + Azure Monitor diagnostics + Graph/PowerShell + Storage.
 
 
+
+---
 
 ### Question 9 of 60
 
@@ -235,6 +253,8 @@ Note:
 
 
 
+---
+
 ### Question 10 of 60
 
 Pin Windows feature update version and control timing/restarts?
@@ -260,6 +280,8 @@ Details:
 
 
 
+---
+
 ### Question 11 of 60
 
 Does MDE EDR policy replace AV, firewall, web protection and ASR policies?
@@ -282,6 +304,8 @@ Details:
  False.
 
 
+
+---
 
 ### Question 12 of 60
 
@@ -308,6 +332,8 @@ Details:
 
 
 
+---
+
 ### Question 13 of 60
 
 Can a Win32 app have more than 10 supersedence nodes?
@@ -330,6 +356,8 @@ Details:
  False.
 
 
+
+---
 
 ### Question 14 of 60
 
@@ -356,6 +384,8 @@ Details:
 
 
 
+---
+
 ### Question 15 of 60
 
 DomainJoined YES, AzureAdJoined NO: why is hybrid join incomplete?
@@ -380,6 +410,8 @@ Details:
  Sync or device join process has not completed.
 
 
+
+---
 
 ### Question 16 of 60
 
@@ -406,6 +438,8 @@ Details:
 
 
 
+---
+
 ### Question 17 of 60
 
 Conditional Access for unenrolled BYOD accessing Exchange Online?
@@ -430,6 +464,8 @@ Details:
  Require app protection policy.
 
 
+
+---
 
 ### Question 18 of 60
 
@@ -456,6 +492,8 @@ Details:
 
 
 
+---
+
 ### Question 19 of 60
 
 OMA-URI setting unavailable in standard templates: profile type?
@@ -480,6 +518,8 @@ Details:
  Custom Profile.
 
 
+
+---
 
 ### Question 20 of 60
 
@@ -507,6 +547,8 @@ Details:
 
 
 
+---
+
 ### Question 21 of 60
 
 Can Microsoft 365 Groups target Intune compliance/configuration policies?
@@ -531,6 +573,8 @@ Details:
 
 
 
+
+---
 
 ### Question 22 of 60
 
@@ -557,6 +601,8 @@ Details:
 
 
 
+---
+
 ### Question 23 of 60
 
 Tool to create .intunewin package?
@@ -581,6 +627,8 @@ Details:
  IntuneWinAppUtil.exe.
 
 
+
+---
 
 ### Question 24 of 60
 
@@ -609,6 +657,8 @@ Details:
 
 
 
+---
+
 ### Question 25 of 60
 
 Windows 365 license not restored during grace period: outcome?
@@ -633,6 +683,8 @@ Details:
  Cloud PC deprovisioned and local data deleted after seven-day grace.
 
 
+
+---
 
 ### Question 26 of 60
 
@@ -659,6 +711,8 @@ Details:
  AppWorkload.log, AppActionProcessor.log, AgentExecutor.log, IntuneManagementExtension.log.
 
 
+
+---
 
 ### Question 27 of 60
 
@@ -687,6 +741,8 @@ Details:
 
 
 
+
+---
 
 ### Question 28 of 60
 
@@ -719,6 +775,8 @@ Note:
 
 
 
+---
+
 ### Question 29 of 60
 
 Helpdesk role to view devices and remotely lock without editing policies?
@@ -744,6 +802,8 @@ Details:
 
 
 
+---
+
 ### Question 30 of 60
 
 dsregcmd: AzureAdJoined YES, DomainJoined YES?
@@ -768,6 +828,8 @@ Details:
  Hybrid Microsoft Entra Joined.
 
 
+
+---
 
 ### Question 31 of 60
 
@@ -800,6 +862,8 @@ Note:
 
 
 
+---
+
 ### Question 32 of 60
 
 Hybrid Windows Hello with DC certificates but no end-user certificates?
@@ -831,6 +895,8 @@ Note:
 
 
 
+---
+
 ### Question 33 of 60
 
 Win32 installer return code 3010?
@@ -855,6 +921,8 @@ Details:
  Installed successfully; restart required.
 
 
+
+---
 
 ### Question 34 of 60
 
@@ -883,6 +951,8 @@ Details:
 
 
 
+---
+
 ### Question 35 of 60
 
 Unenrolled BYOD: app PIN, data transfer restrictions, jailbreak and offline protection?
@@ -907,6 +977,8 @@ Details:
  User-targeted APP plus Conditional Access requiring APP.
 
 
+
+---
 
 ### Question 36 of 60
 
@@ -933,6 +1005,8 @@ Details:
 
 
 
+---
+
 ### Question 37 of 60
 
 Endpoint Analytics sub-score category?
@@ -958,6 +1032,8 @@ Details:
 
 
 
+---
+
 ### Question 38 of 60
 
 Remove Default scope tag from policy: invisible to Default-only admin?
@@ -980,6 +1056,8 @@ Details:
  True.
 
 
+
+---
 
 ### Question 39 of 60
 
@@ -1006,6 +1084,8 @@ Details:
 
 
 
+---
+
 ### Question 40 of 60
 
 Must APP target user groups rather than device groups?
@@ -1028,6 +1108,8 @@ Details:
  True.
 
 
+
+---
 
 ### Question 41 of 60
 
@@ -1053,6 +1135,8 @@ Details:
  Windows 365 Boot.
 
 
+
+---
 
 ### Question 42 of 60
 
@@ -1085,6 +1169,8 @@ Note:
 
 
 
+---
+
 ### Question 43 of 60
 
 Legitimate Excel macro blocked by Office child-process ASR rule: mitigation?
@@ -1116,6 +1202,8 @@ Note:
 
 
 
+---
+
 ### Question 44 of 60
 
 Valid Entra device identity types?
@@ -1142,6 +1230,8 @@ Details:
 
 
 
+---
+
 ### Question 45 of 60
 
 Elevate approved installer without permanent admin?
@@ -1166,6 +1256,8 @@ Details:
  Endpoint Privilege Management rule.
 
 
+
+---
 
 ### Question 46 of 60
 
@@ -1192,6 +1284,8 @@ Details:
 
 
 
+---
+
 ### Question 47 of 60
 
 Initial ASR deployment mode to identify business impact?
@@ -1216,6 +1310,8 @@ Details:
  Audit mode.
 
 
+
+---
 
 ### Question 48 of 60
 
@@ -1242,6 +1338,8 @@ Details:
 
 
 
+---
+
 ### Question 49 of 60
 
 Intune app assignment intents?
@@ -1267,6 +1365,8 @@ Details:
  Available for enrolled, Required, Available without enrollment, Uninstall.
 
 
+
+---
 
 ### Question 50 of 60
 
@@ -1296,6 +1396,8 @@ Details:
 
 
 
+---
+
 ### Question 51 of 60
 
 Teams blocked: noncompliant OS below minimum, grace expired?
@@ -1320,6 +1422,8 @@ Details:
  Upgrade OS to minimum version and reevaluate compliance.
 
 
+
+---
 
 ### Question 52 of 60
 
@@ -1346,6 +1450,8 @@ Details:
 
 
 
+---
+
 ### Question 53 of 60
 
 Nightly unattended Graph compliance export authentication?
@@ -1370,6 +1476,8 @@ Details:
  App-only permissions with managed identity or certificate.
 
 
+
+---
 
 ### Question 54 of 60
 
@@ -1396,6 +1504,8 @@ Details:
 
 
 
+---
+
 ### Question 55 of 60
 
 Logic App stores client secret: recommended replacement?
@@ -1420,6 +1530,8 @@ Details:
  Managed identity.
 
 
+
+---
 
 ### Question 56 of 60
 
@@ -1446,6 +1558,8 @@ Details:
 
 
 
+---
+
 ### Question 57 of 60
 
 ConfigMgr co-management: compliance in Intune, updates/apps in ConfigMgr?
@@ -1464,6 +1578,8 @@ Answer is 2
 AnswerDetails: Move Compliance Policies workload to Intune only.
 
 
+
+---
 
 ### Question 58 of 60
 
@@ -1492,6 +1608,8 @@ Details:
 
 
 
+---
+
 ### Question 59 of 60
 
 Methods to export Intune reporting to Power BI/SIEM?
@@ -1517,6 +1635,8 @@ Details:
  OData Data Warehouse, Diagnostics, CSV, Graph/PowerShell.
 
 
+
+---
 
 ### Question 60 of 60
 
