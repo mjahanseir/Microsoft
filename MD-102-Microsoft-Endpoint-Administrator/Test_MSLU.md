@@ -4,7 +4,10 @@ All 60 questions and choices, with the answer key updated from the supplied grad
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 1 of 60
 
@@ -16,7 +19,13 @@ BitLocker recovery key after BIOS update: where should helpdesk look first?
 4. The physical key taped to the bottom of the laptop
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 3
@@ -31,7 +40,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 2 of 60
 
@@ -43,7 +55,13 @@ APP on unenrolled BYOD after 12 hours offline: what happens?
 4. The user is prompted to re-authenticate.
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 1
@@ -58,7 +76,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 3 of 60
 
@@ -70,7 +91,13 @@ Which is NOT a Zero Trust principle?
 4. Verify explicitly
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 2
@@ -85,7 +112,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 4 of 60
 
@@ -97,7 +127,13 @@ First IME log for overall Win32 app installation activity?
 4. AgentExecutor.log
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 1
@@ -112,7 +148,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 5 of 60
 
@@ -124,7 +163,13 @@ Outlook iOS APP assigned to device group not enforced: why?
 4. The APP requires Conditional Access to be configured first.
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 3
@@ -139,7 +184,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 6 of 60
 
@@ -151,7 +199,13 @@ Required TPM version for Windows 11?
 4. TPM 1.0
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 1
@@ -166,7 +220,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 7 of 60
 
@@ -178,7 +235,13 @@ Relationship between MDM and MAM?
 4. MDM manages applications; MAM manages the entire device.
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 3
@@ -193,7 +256,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 8 of 60
 
@@ -205,7 +271,13 @@ Intune compliance dashboard, nightly reporting, 90-day history and audit alerts:
 4. Endpoint Analytics dashboard only — it covers all compliance and audit scenarios.
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 2
@@ -220,7 +292,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 9 of 60
 
@@ -232,7 +307,13 @@ Built-in Intune RBAC role for creating and assigning roles?
 4. Endpoint Security Manager
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 2
@@ -253,7 +334,10 @@ Note:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 10 of 60
 
@@ -265,7 +349,13 @@ Pin Windows feature update version and control timing/restarts?
 4. Feature Update policies only — they include all timing controls
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 3
@@ -280,7 +370,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 11 of 60
 
@@ -290,7 +383,13 @@ Does MDE EDR policy replace AV, firewall, web protection and ASR policies?
 2. False
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 2
@@ -305,7 +404,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 12 of 60
 
@@ -317,7 +419,13 @@ Hourly detection and correction of a registry misconfiguration?
 4. Windows Update rings with a custom script
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 2
@@ -332,7 +440,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 13 of 60
 
@@ -342,7 +453,13 @@ Can a Win32 app have more than 10 supersedence nodes?
 2. False
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 2
@@ -357,7 +474,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 14 of 60
 
@@ -369,7 +489,13 @@ BitLocker XTS-AES 256, silent TPM, Entra escrow and recovery-key rotation?
 4. Configure BitLocker via Endpoint Security > Disk Encryption with XTS-AES 256, TPM-only authentication (silent), recovery key escrowed to Entra ID. Train helpdesk to rotate key after retrieval using the Intune admin center.
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 4
@@ -384,7 +510,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 15 of 60
 
@@ -396,7 +525,13 @@ DomainJoined YES, AzureAdJoined NO: why is hybrid join incomplete?
 4. The device successfully completed Hybrid join — this output is correct.
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 2
@@ -411,7 +546,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 16 of 60
 
@@ -423,7 +561,13 @@ Existing XTS-AES 128 drive receives 256-bit BitLocker policy: result?
 4. The device is flagged as non-compliant until manually decrypted.
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 1
@@ -438,7 +582,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 17 of 60
 
@@ -450,7 +597,13 @@ Conditional Access for unenrolled BYOD accessing Exchange Online?
 4. Require app protection policy
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 4
@@ -465,7 +618,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 18 of 60
 
@@ -477,7 +633,13 @@ Device only APAC-tagged; admin assigned Default scope only: visibility?
 4. The administrator cannot see the devices at all.
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 4
@@ -492,7 +654,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 19 of 60
 
@@ -504,7 +669,13 @@ OMA-URI setting unavailable in standard templates: profile type?
 4. Endpoint Security Policy
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 2
@@ -519,7 +690,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 20 of 60
 
@@ -532,7 +706,13 @@ Supported Win32 app detection rules?
 5. MSI product code check
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 1, 2, 4, 5
@@ -547,7 +727,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 21 of 60
 
@@ -558,7 +741,13 @@ Can Microsoft 365 Groups target Intune compliance/configuration policies?
 
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 2
@@ -574,7 +763,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 22 of 60
 
@@ -586,7 +778,13 @@ MDE malware risk HIGH integrated with Intune and Conditional Access: sequence?
 4. Intune sends a remote wipe to the device → MDE clears the alert → Conditional Access grants access.
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 2
@@ -601,7 +799,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 23 of 60
 
@@ -613,7 +814,13 @@ Tool to create .intunewin package?
 4. Microsoft Deployment Toolkit (MDT)
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 1
@@ -628,7 +835,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 24 of 60
 
@@ -642,7 +852,13 @@ Supported Windows 365 Cloud PC remote actions?
 6. Resize (change vCPU/RAM/Storage)
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 1, 2, 3, 5, 6
@@ -657,7 +873,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 25 of 60
 
@@ -669,7 +888,13 @@ Windows 365 license not restored during grace period: outcome?
 4. The Cloud PC is deprovisioned — the user's data and settings are permanently deleted.
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 4
@@ -684,7 +909,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 26 of 60
 
@@ -697,7 +925,13 @@ Valid IME log files?
 5. IntuneManagementExtension.log
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 1, 3, 4, 5
@@ -712,7 +946,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 27 of 60
 
@@ -726,7 +963,13 @@ Windows Hello for Business trust models only for hybrid joined environments?
 
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 1, 2, 3
@@ -742,7 +985,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 28 of 60
 
@@ -754,7 +1000,13 @@ Group Policy Analytics says Not Supported: meaning?
 4. The setting has no equivalent in Intune and cannot be configured via MDM.
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 4
@@ -775,7 +1027,10 @@ Note:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 29 of 60
 
@@ -787,7 +1042,13 @@ Helpdesk role to view devices and remotely lock without editing policies?
 4. Policy and Profile Manager
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 3
@@ -802,7 +1063,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 30 of 60
 
@@ -814,7 +1078,13 @@ dsregcmd: AzureAdJoined YES, DomainJoined YES?
 4. The device has duplicate join records and must be cleaned up.
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 1
@@ -829,7 +1099,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 31 of 60
 
@@ -841,7 +1114,13 @@ Win32 app error 0x87D1041C?
 4. The application package exceeds the maximum size limit.
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 2
@@ -862,7 +1141,10 @@ Note:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 32 of 60
 
@@ -874,7 +1156,13 @@ Hybrid Windows Hello with DC certificates but no end-user certificates?
 4. Key Trust
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 4
@@ -895,7 +1183,10 @@ Note:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 33 of 60
 
@@ -907,7 +1198,13 @@ Win32 installer return code 3010?
 4. The application was already installed and no action was taken.
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 1
@@ -922,7 +1219,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 34 of 60
 
@@ -936,7 +1236,13 @@ Which listed roles are built-in Intune RBAC roles?
 6. Help Desk Operator
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 1, 2, 3, 4, 6
@@ -951,7 +1257,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 35 of 60
 
@@ -963,7 +1272,13 @@ Unenrolled BYOD: app PIN, data transfer restrictions, jailbreak and offline prot
 4. Compliance Policies requiring device passcode + Conditional Access requiring device compliance.
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 3
@@ -978,7 +1293,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 36 of 60
 
@@ -990,7 +1308,13 @@ Automatically uninstall Win32 v3 and install v4?
 4. Use the Retire action on all devices running version 3.0 first.
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 2
@@ -1005,7 +1329,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 37 of 60
 
@@ -1017,7 +1344,13 @@ Endpoint Analytics sub-score category?
 4. Application Deployment Score
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 3
@@ -1032,7 +1365,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 38 of 60
 
@@ -1042,7 +1378,13 @@ Remove Default scope tag from policy: invisible to Default-only admin?
 2. False
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 1
@@ -1057,7 +1399,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 39 of 60
 
@@ -1069,7 +1414,13 @@ Recommended MDE onboarding for Intune-managed Windows?
 4. Use Windows Update to push the MDE onboarding package
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 2
@@ -1084,7 +1435,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 40 of 60
 
@@ -1094,7 +1448,13 @@ Must APP target user groups rather than device groups?
 2. False
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 1
@@ -1109,7 +1469,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 41 of 60
 
@@ -1121,7 +1484,13 @@ Shared thin-client call centre with personalized Cloud PCs and no local desktop?
 4. Windows 365 Switch — so agents can toggle between local desktop and Cloud PC
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 1
@@ -1136,7 +1505,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 42 of 60
 
@@ -1148,7 +1520,13 @@ Details:
 4. Conditional Access immediately blocks all corporate resources.
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 2
@@ -1169,7 +1547,10 @@ Note:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 43 of 60
 
@@ -1181,7 +1562,13 @@ Legitimate Excel macro blocked by Office child-process ASR rule: mitigation?
 4. Re-deploy the application as a Win32 app to bypass the ASR rule.
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 3
@@ -1202,7 +1589,10 @@ Note:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 44 of 60
 
@@ -1215,7 +1605,13 @@ Valid Entra device identity types?
 5. Hybrid Microsoft Entra Joined
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 3, 4, 5
@@ -1230,7 +1626,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 45 of 60
 
@@ -1242,7 +1641,13 @@ Elevate approved installer without permanent admin?
 4. App deployment as 'System context' in a Win32 assignment
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 3
@@ -1257,7 +1662,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 46 of 60
 
@@ -1269,7 +1677,13 @@ What does Remote Help store after session?
 4. A transcript of all keystrokes entered during the session.
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 3
@@ -1284,7 +1698,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 47 of 60
 
@@ -1296,7 +1713,13 @@ Initial ASR deployment mode to identify business impact?
 4. Disabled mode
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 3
@@ -1311,7 +1734,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 48 of 60
 
@@ -1323,7 +1749,13 @@ Jailbroken iPhone with APP Block access conditional launch?
 4. The user receives a warning but can still access Outlook.
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 3
@@ -1338,7 +1770,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 49 of 60
 
@@ -1351,7 +1786,13 @@ Intune app assignment intents?
 5. Uninstall
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 1, 2, 3, 5
@@ -1366,7 +1807,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 50 of 60
 
@@ -1380,7 +1824,13 @@ Endpoint Analytics sub-score categories?
 
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 1, 2, 3, 5
@@ -1396,7 +1846,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 51 of 60
 
@@ -1408,7 +1861,13 @@ Teams blocked: noncompliant OS below minimum, grace expired?
 4. Upgrade the device OS to meet the minimum version requirement, which will resolve compliance and restore access.
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 4
@@ -1423,7 +1882,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 52 of 60
 
@@ -1435,7 +1897,13 @@ Low Startup Performance, boot >180 sec: where to investigate?
 4. Examine startup process data in the Endpoint Analytics Startup Performance report to identify processes with high boot impact
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 4
@@ -1450,7 +1918,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 53 of 60
 
@@ -1462,7 +1933,13 @@ Nightly unattended Graph compliance export authentication?
 4. Delegated permissions with admin user credentials
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 2
@@ -1477,7 +1954,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 54 of 60
 
@@ -1489,7 +1969,13 @@ Win32 install exit 0 but Intune reports Failed?
 4. The .intunewin package is corrupted and must be repackaged.
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 1
@@ -1504,7 +1990,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 55 of 60
 
@@ -1516,7 +2005,13 @@ Logic App stores client secret: recommended replacement?
 4. Use delegated permissions with a service account instead of app-only.
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 3
@@ -1531,7 +2026,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 56 of 60
 
@@ -1543,7 +2041,12 @@ Two APPs require four- and six-digit PIN: which wins?
 4. The policy assigned most recently.
 
 
----
+<br><br>
+<hr>
+
+<br><br>
+
+### 
 
 
 Answer is 3
@@ -1558,7 +2061,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 57 of 60
 
@@ -1570,7 +2076,13 @@ ConfigMgr co-management: compliance in Intune, updates/apps in ConfigMgr?
 4. Deploy the Intune Management Extension alongside ConfigMgr on all devices.
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 2
@@ -1579,7 +2091,10 @@ AnswerDetails: Move Compliance Policies workload to Intune only.
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 58 of 60
 
@@ -1593,7 +2108,13 @@ Components of Microsoft Intune Suite?
 6. Cloud PKI
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 1, 2, 4, 5, 6
@@ -1608,7 +2129,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 59 of 60
 
@@ -1621,7 +2145,13 @@ Methods to export Intune reporting to Power BI/SIEM?
 5. Direct SQL database export from Intune backend
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 1, 2, 3, 4
@@ -1636,7 +2166,10 @@ Details:
 
 
 
----
+<br><br>
+<hr>
+
+<br><br>
 
 ### Question 60 of 60
 
@@ -1648,7 +2181,13 @@ Personal BYOD registers with Entra without full corporate join?
 4. Hybrid Microsoft Entra Joined
 
 
+<br><br>
+
 ---
+
+<br><br>
+
+
 
 
 Answer is 2
